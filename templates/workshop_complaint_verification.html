@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Table</title>
+</head>
+<body>
+    <h2>User List</h2>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Bus name</th>
+                <th>Bus number</th>
+                <th>Complaint</th>
+                <th>confirmation</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- User 1 -->
+            <tr>
+                <td>abc</td>
+                <td>KL-13AN96</td>
+                <td>water service,repairing</td>
+                <td><form action="/approve" method="post" style="display:inline;">
+                        <input type="hidden" name="user_id" value="2">
+                        <input type="submit" value="accept">
+                    </form>
+                    <form action="/approve" method="post" style="display:inline;">
+                        <input type="hidden" name="user_id" value="2">
+                        <input type="submit" value="reject">
+                    </form>
+                    </td>
+            </tr>
+
+            <!-- User 2 -->
+            <tr>
+                <td>royal</td>
+                <td>KL-59234</td>
+                <td>service,repairing</td>
+                              <td><form action="/approve" method="post" style="display:inline;">
+                        <input type="hidden" name="user_id" value="2">
+                        <input type="submit" value="accept">
+                    </form>
+                <form action="/approve" method="post" style="display:inline;">
+                        <input type="hidden" name="user_id" value="2">
+                        <input type="submit" value="reject">
+                    </form>
+                    </td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
+
+
+
